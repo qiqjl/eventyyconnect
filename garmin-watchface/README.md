@@ -1,6 +1,7 @@
 # Orbit – Garmin watch face
 
-Digital time with a step-goal ring, date, heart rate, battery and step count.
+Digital time with a step-goal ring, date, heart rate, battery, step count
+and VO2 max (running, or cycling if there is no running value).
 A white dot circles the ring to mark seconds while the watch is awake. On AMOLED
 watches the always-on view is a small dim time that moves every minute.
 

@@ -7,6 +7,7 @@ import Toybox.Math;
 import Toybox.System;
 import Toybox.Time;
 import Toybox.Time.Gregorian;
+import Toybox.UserProfile;
 import Toybox.WatchUi;
 
 class OrbitView extends WatchUi.WatchFace {
@@ -66,7 +67,7 @@ class OrbitView extends WatchUi.WatchFace {
         drawTime(dc, clock, is24Hour, w / 2, h * 0.45, w * 0.74, Graphics.COLOR_WHITE, accent);
 
         // Heart rate on the left, battery on the right.
-        var rowY = h * 0.70;
+        var rowY = h * 0.67;
         var icon = w * 0.032;
         var hr = heartRate();
         drawHeart(dc, w * 0.27, rowY, icon);
@@ -79,8 +80,13 @@ class OrbitView extends WatchUi.WatchFace {
         drawLeft(dc, w * 0.63, rowY, battery.format("%d") + "%");
 
         dc.setColor(accent, Graphics.COLOR_TRANSPARENT);
-        drawCentered(dc, w / 2, h * 0.83, Graphics.FONT_XTINY,
+        drawCentered(dc, w / 2, h * 0.765, Graphics.FONT_XTINY,
             (steps == null ? "--" : steps.toString()) + " steps");
+
+        var vo2 = vo2Max();
+        dc.setColor(0xAAAAAA, Graphics.COLOR_TRANSPARENT);
+        drawCentered(dc, w / 2, h * 0.855, Graphics.FONT_XTINY,
+            "VO2max " + (vo2 == null ? "--" : vo2.toString()));
     }
 
     // AMOLED always-on: small dim time only, moved every minute to avoid burn-in.
@@ -218,6 +224,15 @@ class OrbitView extends WatchUi.WatchFace {
             return sample.heartRate;
         }
         return null;
+    }
+
+    // Running VO2 max, or cycling if there is no running estimate yet.
+    private function vo2Max() as Number? {
+        var profile = UserProfile.getProfile();
+        if (profile.vo2maxRunning != null) {
+            return profile.vo2maxRunning;
+        }
+        return profile.vo2maxCycling;
     }
 
     private function accentColor() as Number {
