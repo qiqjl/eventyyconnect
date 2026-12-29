@@ -26,6 +26,9 @@
             <iq:product id="venu3"/>
             <iq:product id="venu3s"/>
             <iq:product id="vivoactive5"/>
+            <iq:product id="fenix8pro47mm"/>
+            <iq:product id="fenix8solar47mm"/>
+            <iq:product id="fenix8solar51mm"/>
         </iq:products>
         <iq:permissions>
             <iq:uses-permission id="UserProfile"/>

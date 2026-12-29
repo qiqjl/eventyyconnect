@@ -21,7 +21,7 @@ stand-in for the watch. It is not a Garmin simulator screenshot.
 
 Or from a terminal, inside `classic` or `stacked`:
 
-    monkeyc -d fenix7 -f monkey.jungle -o bin/face.prg -y /path/to/developer_key
+    monkeyc -d fenix847mm -f monkey.jungle -o bin/face.prg -y /path/to/developer_key
 
 If your watch is not listed in `manifest.xml`, add its device id there.
 
