@@ -1,0 +1,16 @@
+info face="Jost-Medium" size=29 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
+common lineHeight=31 base=26 scaleW=256 scaleH=23 pages=1 packed=0 alphaChnl=1 redChnl=0 greenChnl=0 blueChnl=0
+page id=0 file="value.png"
+chars count=12
+char id=44 x=190 y=0 width=9 height=10 xoffset=0 yoffset=22 xadvance=9 page=0 chnl=15
+char id=45 x=182 y=0 width=7 height=9 xoffset=0 yoffset=17 xadvance=6 page=0 chnl=15
+char id=48 x=0 y=0 width=18 height=21 xoffset=0 yoffset=5 xadvance=18 page=0 chnl=15
+char id=49 x=19 y=0 width=14 height=22 xoffset=0 yoffset=4 xadvance=14 page=0 chnl=15
+char id=50 x=34 y=0 width=18 height=21 xoffset=0 yoffset=5 xadvance=18 page=0 chnl=15
+char id=51 x=53 y=0 width=17 height=21 xoffset=0 yoffset=5 xadvance=17 page=0 chnl=15
+char id=52 x=71 y=0 width=18 height=21 xoffset=0 yoffset=5 xadvance=18 page=0 chnl=15
+char id=53 x=90 y=0 width=17 height=21 xoffset=0 yoffset=5 xadvance=17 page=0 chnl=15
+char id=54 x=108 y=0 width=18 height=21 xoffset=0 yoffset=5 xadvance=18 page=0 chnl=15
+char id=55 x=127 y=0 width=17 height=21 xoffset=0 yoffset=5 xadvance=16 page=0 chnl=15
+char id=56 x=145 y=0 width=17 height=21 xoffset=0 yoffset=5 xadvance=17 page=0 chnl=15
+char id=57 x=163 y=0 width=18 height=21 xoffset=0 yoffset=5 xadvance=18 page=0 chnl=15

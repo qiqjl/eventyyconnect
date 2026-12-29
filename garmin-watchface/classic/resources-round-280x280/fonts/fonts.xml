@@ -1,0 +1,4 @@
+<fonts>
+    <font id="Value" filename="value.fnt" antialias="true"/>
+    <font id="Label" filename="label.fnt" antialias="true"/>
+</fonts>

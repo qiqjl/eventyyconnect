@@ -1,0 +1,14 @@
+info face="BarlowCondensed-SemiBold" size=226 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
+common lineHeight=246 base=205 scaleW=1024 scaleH=165 pages=1 packed=0 alphaChnl=1 redChnl=0 greenChnl=0 blueChnl=0
+page id=0 file="time.png"
+chars count=10
+char id=48 x=0 y=0 width=102 height=164 xoffset=0 yoffset=41 xadvance=102 page=0 chnl=15
+char id=49 x=103 y=0 width=62 height=159 xoffset=0 yoffset=43 xadvance=62 page=0 chnl=15
+char id=50 x=166 y=0 width=96 height=161 xoffset=0 yoffset=41 xadvance=96 page=0 chnl=15
+char id=51 x=263 y=0 width=96 height=161 xoffset=0 yoffset=43 xadvance=96 page=0 chnl=15
+char id=52 x=360 y=0 width=104 height=159 xoffset=0 yoffset=43 xadvance=104 page=0 chnl=15
+char id=53 x=465 y=0 width=97 height=161 xoffset=0 yoffset=43 xadvance=97 page=0 chnl=15
+char id=54 x=563 y=0 width=97 height=163 xoffset=0 yoffset=41 xadvance=97 page=0 chnl=15
+char id=55 x=661 y=0 width=89 height=159 xoffset=0 yoffset=43 xadvance=89 page=0 chnl=15
+char id=56 x=751 y=0 width=98 height=163 xoffset=0 yoffset=41 xadvance=98 page=0 chnl=15
+char id=57 x=850 y=0 width=96 height=163 xoffset=0 yoffset=41 xadvance=96 page=0 chnl=15
