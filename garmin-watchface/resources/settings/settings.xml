@@ -1,0 +1,10 @@
+<settings>
+    <setting propertyKey="@Properties.AccentColor" title="@Strings.AccentTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.AccentCyan</listEntry>
+            <listEntry value="1">@Strings.AccentOrange</listEntry>
+            <listEntry value="2">@Strings.AccentGreen</listEntry>
+            <listEntry value="3">@Strings.AccentPink</listEntry>
+        </settingConfig>
+    </setting>
+</settings>
