@@ -11,6 +11,9 @@ import Toybox.WatchUi;
 // Coordinates are written for a 454 px screen and scaled with u().
 class FaceBase extends WatchUi.WatchFace {
 
+    // Own names, because the font only has A-Z and the system's are translated.
+    protected const DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"] as Array<String>;
+
     protected var _sleeping as Boolean = false;
     protected var _amoled as Boolean = false;
     protected var _scale as Float = 1.0;

@@ -2,7 +2,7 @@
 
 Two watch faces for round Garmin watches, each its own app:
 
-- `classic/`: analog hands, with steps, date, heart rate and VO2 max.
+- `classic/`: analog hands, with steps, full date, heart rate and VO2 max.
 - `stacked/`: large hours over minutes, with date, heart rate, VO2 max and steps.
 
 On AMOLED watches the always-on view is dimmed and only shows the time.

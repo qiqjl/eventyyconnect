@@ -9,6 +9,9 @@ import Toybox.WatchUi;
 
 class ClassicView extends FaceBase {
 
+    private const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN",
+        "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"] as Array<String>;
+
     private var _valueFont as FontType;
     private var _labelFont as FontType;
 
@@ -28,7 +31,9 @@ class ClassicView extends FaceBase {
         drawMarkers(dc, ivory, pick(0x5B5F66, 0x555555));
 
         var today = Gregorian.info(Time.now(), Time.FORMAT_SHORT);
-        text(dc, 392, 227, _valueFont, ivory, today.day.format("%d"), center);
+        text(dc, 326, 202, _labelFont, red, DAYS[(today.day_of_week as Number) - 1], center);
+        text(dc, 326, 228, _valueFont, ivory, today.day.format("%d"), center);
+        text(dc, 326, 254, _labelFont, gray, MONTHS[(today.month as Number) - 1], center);
 
         text(dc, 227, 110, _valueFont, ivory, stepText(ActivityMonitor.getInfo().steps), center);
         text(dc, 227, 137, _labelFont, gray, "STEPS", center);
@@ -72,8 +77,7 @@ class ClassicView extends FaceBase {
             if (i % 5 != 0) {
                 dc.setColor(minor, Graphics.COLOR_TRANSPARENT);
                 bar(dc, angle, 211, 218, 2.5, false);
-            } else if (i != 15) {
-                // The date sits in place of the 3 o'clock marker.
+            } else {
                 dc.setColor(major, Graphics.COLOR_TRANSPARENT);
                 var quarter = i % 15 == 0;
                 bar(dc, angle, quarter ? 182 : 188, 218, quarter ? 9 : 5, false);

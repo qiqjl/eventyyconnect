@@ -8,9 +8,6 @@ import Toybox.WatchUi;
 
 class StackedView extends FaceBase {
 
-    // Own names, because the font only has A-Z and the system's are translated.
-    private const DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"] as Array<String>;
-
     private var _timeFont as FontType;
     private var _valueFont as FontType;
     private var _labelFont as FontType;
